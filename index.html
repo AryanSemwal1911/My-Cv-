@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Aryan Semval — UI/UX Designer Resume</title>
+
+  
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #17213a;
+  --muted: #52617d;
+  --line: #e3e8f2;
+  --soft: #f5f7fb;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #eef0f4;
+  color: var(--ink);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 10pt;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* =========================================================
+   A4 SCREEN SHEET
+   Exact A4 proportion. Print rules below take over for PDF.
+========================================================= */
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 24px auto;
+  display: grid;
+  grid-template-columns: 37% 63%;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(20, 30, 50, 0.08);
+}
+
+/* =========================================================
+   LEFT COLUMN
+========================================================= */
+
+aside {
+  min-width: 0;
+  padding: 14mm 8mm 12mm 13mm;
+  background: #fff;
+}
+
+h1 {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 36pt;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1.2px;
+}
+
+.role {
+  margin: 4mm 0 10mm;
+  color: var(--muted);
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* Contact */
+
+.contact {
+  display: grid;
+  gap: 3mm;
+  margin-bottom: 9mm;
+}
+
+.contact-item {
+  display: grid;
+  grid-template-columns: 4.5mm minmax(0, 1fr);
+  gap: 2mm;
+  align-items: start;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 8pt;
+  line-height: 1.45;
+}
+
+.contact-item a {
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.icon {
+  width: 4.5mm;
+  height: 4.5mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.1mm;
+  color: #23314f;
+  font-size: 7pt;
+  font-weight: 600;
+}
+
+.icon svg {
+  width: 3.8mm;
+  height: 3.8mm;
+  display: block;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Sidebar sections */
+
+.side-section {
+  margin-top: 8mm;
+}
+
+.side-section h2 {
+  margin: 0 0 4mm;
+  font-family: Manrope, sans-serif;
+  font-size: 11pt;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Software */
+
+.software {
+  display: grid;
+  gap: 2.8mm;
+}
+
+.software-item {
+  display: flex;
+  align-items: center;
+  gap: 2.4mm;
+  color: var(--muted);
+  font-size: 7.8pt;
+  line-height: 1.3;
+}
+
+.app {
+  width: 5.5mm;
+  height: 5.5mm;
+  flex: 0 0 5.5mm;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 1.2mm;
+  background: #fff;
+  overflow: hidden;
+}
+.app img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Skills */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2mm;
+}
+
+.pill {
+  padding: 1.6mm 2.7mm;
+  border-radius: 10mm;
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 7.2pt;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   RIGHT COLUMN
+========================================================= */
+
+main {
+  min-width: 0;
+  padding: 13.5mm 12mm 12mm 7mm;
+  background: #fff;
+}
+
+/* About */
+
+.section-title {
+  margin: 0 0 4mm;
+  font-family: Manrope, sans-serif;
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.intro p {
+  margin: 0;
+  color: #485775;
+  font-size: 8.8pt;
+  line-height: 1.55;
+}
+
+hr {
+  margin: 5.5mm 0 5.2mm;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Projects */
+
+.projects-title {
+  margin: 0 0 4mm;
+  font-family: Manrope, sans-serif;
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5mm;
+}
+
+.project {
+  min-width: 0;
+  padding: 3mm;
+  border: 1px solid #dde4ef;
+  border-radius: 3mm;
+  background: #fff;
+}
+
+.project-image {
+  width: 100%;
+  height: 31mm;
+  margin-bottom: 3mm;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 2.5mm;
+  background: var(--soft);
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 2.5mm;
+}
+
+.project h3 {
+  margin: 0 0 1.6mm;
+  font-family: Manrope, sans-serif;
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: -0.15px;
+}
+
+.project p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 7.7pt;
+  line-height: 1.5;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 2.7mm;
+  color: #5688ed;
+  text-decoration: none;
+  font-size: 7.1pt;
+  font-weight: 600;
+}
+
+/* Education */
+
+.details {
+  margin-top: 9mm;
+}
+
+.detail {
+  margin-bottom: 0;
+}
+
+.detail-heading {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.timeline {
+  margin-top: 4mm;
+}
+
+.edu {
+  margin: 0 0 4mm;
+  color: var(--muted);
+  font-size: 8pt;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   RESPONSIVE DESKTOP / TABLET
+========================================================= */
+
+@media screen and (max-width: 900px) {
+  body {
+    background: #eef0f4;
+  }
+
+  .page {
+    width: calc(100% - 24px);
+    min-height: auto;
+    margin: 12px auto;
+    grid-template-columns: 37% 63%;
+  }
+
+  aside {
+    padding: 32px 20px 32px 28px;
+  }
+
+  main {
+    padding: 30px 28px 32px 20px;
+  }
+
+  a {
+    color: #F2802A;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #D96A18;
+    text-decoration: none;
+}
+
+  h1 {
+    font-size: clamp(30px, 5vw, 38pt);
+  }
+
+  .contact-item,
+  .software-item,
+  .edu {
+    font-size: 11px;
+  }
+
+  .intro p {
+    font-size: 11px;
+  }
+
+  .project p {
+    font-size: 9.5px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media screen and (max-width: 640px) {
+  html,
+  body {
+    background: #fff;
+  }
+
+  .page {
+    width: 100%;
+    min-height: auto;
+    margin: 0;
+    display: block;
+    box-shadow: none;
+  }
+
+  aside,
+  main {
+    padding: 34px 24px;
+  }
+
+  aside {
+    border-bottom: 1px solid var(--line);
+  }
+
+  h1 {
+    font-size: clamp(44px, 13vw, 62px);
+  }
+
+  .role {
+    margin: 7px 0 30px;
+    font-size: 10px;
+  }
+
+  .contact {
+    gap: 12px;
+    margin-bottom: 34px;
+  }
+
+  .contact-item {
+    font-size: 12px;
+  }
+
+  .side-section {
+    margin-top: 30px;
+  }
+
+  .side-section h2,
+  .section-title,
+  .projects-title,
+  .detail-heading {
+    font-size: 18px;
+  }
+
+  .software {
+    gap: 11px;
+  }
+
+  .software-item {
+    font-size: 12px;
+  }
+
+  .pill {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  main {
+    padding-top: 34px;
+  }
+
+  .intro p {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  hr {
+    margin: 28px 0;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .project-image {
+    height: 180px;
+  }
+
+  .project h3 {
+    font-size: 18px;
+  }
+
+  .project p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .link {
+    font-size: 11px;
+  }
+
+  .details {
+    margin-top: 38px;
+  }
+
+  .edu {
+    font-size: 12px;
+  }
+}
+
+/* =========================================================
+   PDF / PRINT
+========================================================= */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 0;
+    background: #fff !important;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    min-height: 297mm;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 37% 63%;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: none;
+    border-radius: 0;
+    page-break-after: avoid;
+    page-break-inside: avoid;
+  }
+
+  aside {
+    padding: 14mm 8mm 12mm 13mm;
+  }
+
+  main {
+    padding: 13.5mm 12mm 12mm 7mm;
+  }
+
+  h1 {
+    font-size: 34pt;
+  }
+
+  .role {
+    font-size: 8pt;
+  }
+
+  .contact-item {
+    font-size: 8pt;
+  }
+
+  .software-item {
+    font-size: 7.8pt;
+  }
+
+  .pill {
+    font-size: 7.2pt;
+  }
+
+  .intro p {
+    font-size: 8.8pt;
+  }
+
+  .project p {
+    font-size: 7.7pt;
+  }
+
+  .edu {
+    font-size: 8pt;
+  }
+
+  .project,
+  .detail,
+  .side-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+</style>
+
+</head>
+
+
+<body>
+
+  <div class="page">
+
+    <!-- =========================
+         LEFT SIDEBAR
+    ========================= -->
+
+    <aside>
+
+      <h1>
+        ARYAN<br>
+        SEMVAL
+      </h1>
+
+      <div class="role">
+        UI/UX Designer
+      </div>
+
+
+      <!-- CONTACT -->
+
+      <div class="contact">
+
+        <div class="contact-item">
+
+          <span class="icon">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/>
+              <circle cx="12" cy="9" r="2.2"/>
+            </svg>
+
+          </span>
+
+          <span>
+            Qutub Vihar Phase-2 ,<br>
+            Near Dwarka Sector-19 ,<br>
+            New Delhi- 110071
+          </span>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <span class="icon">
+
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m4 7 8 6 8-6"/>
+            </svg>
+
+          </span>
+
+          <a href="mailto:onlineclasesbyaryan@gmail.com">
+            onlineclasesbyaryan@gmail.com
+          </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <span class="icon">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M7.5 3.5h3l1.4 4-2.1 1.7a15.2 15.2 0 0 0 5 5l1.7-2.1 4 1.4v3c0 1.1-.9 2-2 2C11.2 18.5 5.5 12.8 5.5 5.5c0-1.1.9-2 2-2Z"/>
+            </svg>
+
+          </span>
+
+          <a href="tel:+919958612074">
+            +91 9958612074
+          </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <span class="icon">
+
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"/>
+            </svg>
+
+          </span>
+
+          <a
+            href="https://aryan-uiux-portfolio.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Portfolio
+
+          </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <span class="icon">
+            in
+          </span>
+
+          <a
+            href="https://www.linkedin.com/in/aryan-semval-07275943a/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            LinkedIn
+
+          </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <span class="icon">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M9 18c-4 1.2-4-2-5-2m10 4v-3.5c0-1 .1-1.4-.5-2 2.1-.2 4.3-1 4.3-4.5a3.5 3.5 0 0 0-1-2.5 3.2 3.2 0 0 0-.1-2.5s-.8-.3-2.6 1a9 9 0 0 0-4.7 0c-1.8-1.3-2.6-1-2.6-1a3.2 3.2 0 0 0-.1 2.5 3.5 3.5 0 0 0-1 2.5c0 3.5 2.2 4.3 4.3 4.5-.5.4-.7.9-.7 1.7V20"/>
+            </svg>
+
+          </span>
+
+          <a
+            href="https://github.com/AryanSemwal1911"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            GitHub
+
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- SOFTWARES -->
+
+      <section class="side-section">
+
+        <h2>
+          Software Skills
+        </h2>
+
+        <div class="software">
+
+          <div class="software-item">
+            <span class="app"><img src="C:\Users\91995\Desktop\figma.png" alt="Figma logo"></span>
+            Figma
+          </div>
+
+             <div class="software-item">
+            <span class="app"><img src="C:\Users\91995\Desktop\.png" alt="Canva logo"></span>
+            Canva
+          </div>
+
+             <div class="software-item">
+             <span class="app"><img src="logos/magnific.png" alt="Magnific AI logo"></span>
+             Magnific
+          </div>          
+          <div class="software-item">
+            <span class="app"><img src="logos/webflow.png" alt="Webflow logo"></span>
+            Webflow
+          </div>
+
+          <div class="software-item">
+            <span class="app"><img src="logos/wordpress.png" alt="WordPress logo"></span>
+            WordPress
+          </div>
+
+          <div class="software-item">
+            <span class="app"><img src="logos/elementor.png" alt="Elementor logo"></span>
+            Elementor
+          </div>
+
+          <div class="software-item">
+            <span class="app"><img src="logos/woocommerce.png" alt="WooCommerce logo"></span>
+            WooCommerce
+          </div>
+          
+          <div class="software-item">
+            <span class="app"><img src="logos/magento.png" alt="Magento logo"></span>
+            Magento (Adobe Commerce)
+          </div>          
+
+          <div class="software-item">
+            <span class="app"><img src="logos/vscode.png" alt="Visual Studio Code logo"></span>
+            Visual Studio Code
+          </div>
+
+          <div class="software-item">
+            <span class="app"><img src="logos/illustrator.png" alt="Adobe Illustrator logo"></span>
+            Adobe Illustrator
+          </div>
+
+          <div class="software-item">
+            <span class="app"><img src="logos/photoshop.png" alt="Adobe Photoshop logo"></span>
+            Adobe Photoshop
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- SKILLS -->
+
+      <section class="side-section">
+
+        <h2>
+          Skills
+        </h2>
+
+        <div class="skills">
+
+          <span class="pill">
+            UI Design
+          </span>
+
+          <span class="pill">
+            UX Design
+          </span>
+
+          <span class="pill">
+            Wireframing
+          </span>
+
+          <span class="pill">
+            Web Design
+          </span>
+
+          <span class="pill">
+            Prototyping
+          </span>
+
+          <span class="pill">
+            Responsive Design
+          </span>
+
+            <span class="pill">
+          Pricing Management
+          </span>          
+
+             <span class="pill">
+          E-Commerce Management
+          </span>          
+           <span class="pill">
+          Product Listing & Creation
+          </span>          
+
+          <span class="pill">
+            Product Catalog Management
+          </span>          
+
+           <span class="pill">
+          Category & Inventory Management
+          </span>          
+
+            <span class="pill">
+          Product Configuration Management
+          </span>          
+
+        </div>
+
+      </section>
+
+    </aside>
+
+
+    <!-- =========================
+         MAIN
+    ========================= -->
+
+    <main>
+
+      <!-- ABOUT -->
+
+      <h2 class="section-title">
+        Profile
+      </h2>
+
+      <section class="intro">
+
+        <p>
+
+         UI/UX Designer and Web Designer at <a href="https://sparshmedia.com/" target="_blank">Sparsh Media</a>, currently pursuing B.Com (Hons) 
+         from the School of Open Learning, University of Delhi. 
+
+          <br>
+          <br>
+
+          Experienced in designing user-friendly interfaces, customizing websites, and managing e-commerce platforms
+           using Magento and WooCommerce. Familiar with basic HTML and CSS.
+
+        </p>
+
+      </section>
+
+
+      <hr>
+
+
+      <!-- WORK EXPERIENCE -->
+
+      <section>
+
+        <h3 class="projects-title">
+          Featured Projects
+        </h3>
+
+
+        <div class="projects">
+
+
+          <!-- SIDE QUEST -->
+
+          <article class="project">
+
+            <div class="project-image">
+
+              <img
+                src="https://aryan-uiux-portfolio.vercel.app/images/sidequest.webp"
+                alt="Side Quest App">
+
+            </div>
+
+            <h3>
+              SideQuest
+            </h3>
+
+            <p>
+              Designed an experience that helps users
+              discover nearby activities and spontaneous
+              adventures, making it easier to turn free
+              time into memorable plans.
+            </p>
+
+            <a
+              class="link"
+              href="https://www.figma.com/design/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4540-503&t=bkJisn1E3KUhdqKN-1"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Figma Prototype ↗
+
+            </a>
+
+          </article>
+
+
+          <!-- ALPINE -->
+
+          <article class="project">
+
+            <div class="project-image">
+
+              <img
+                src="https://aryan-uiux-portfolio.vercel.app/images/alpine.png"
+                alt="Alpine E-commerce Website">
+
+            </div>
+
+            <h3>
+              Alpine
+            </h3>
+
+            <p>
+              Designed a clean and modern
+              <br>
+              e-commerce website focused
+              <br>
+              on easy product discovery,
+              <br>
+              smooth navigation and a simple
+              <br>
+              shopping experience.
+            </p>
+
+            <a
+              class="link"
+              href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3419-15244&t=x78UUPTCSDtdY6os-1"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Figma Prototype ↗
+
+            </a>
+
+          </article>
+
+
+                    <!-- Es -->
+
+          <article class="project">
+
+            <div class="project-image">
+
+              <img
+                src="https://aryan-uiux-portfolio.vercel.app/images/espira.webp"
+                alt="Espiras Cafe App">
+
+            </div>
+
+           <h3>
+  Espira Cafe
+</h3>
+
+<p>
+  Designed an interactive coffee
+  <br>
+  customization experience focused
+  <br>
+  on personalized brewing, smooth
+  <br>
+  animations and a playful way
+  <br>
+  to create your perfect coffee.
+</p>
+
+            <a
+              class="link"
+              href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4357-75&t=HbB8rkUuA1EnlC8H-1"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Figma Prototype ↗
+
+            </a>
+
+          </article>
+
+
+          <!-- PICKLEME -->
+
+          <article class="project">
+
+            <div class="project-image metro">
+
+              <img
+                src="https://aryan-uiux-portfolio.vercel.app/images/pickle.webp"
+                alt="PickleMe Sports App">
+
+            </div>
+
+            <h3>
+              PickleMe
+            </h3>
+
+            <p>
+              Designed a user-friendly sports app focused
+              on making sports activities and information
+              easier to explore, with a smooth interface
+              and intuitive user experience.
+            </p>
+
+            <a
+              class="link"
+              href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3793-3325&t=x78UUPTCSDtdY6os-1"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Figma Prototype ↗
+
+            </a>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- EDUCATION -->
+
+      <section class="details">
+
+        <div class="detail">
+
+          <div class="detail-heading">
+            Education
+          </div>
+
+          <div class="timeline">
+
+            <div class="edu">
+              Certificate in UI &amp; UX Designing <br>
+              Professional Certification from Global Design Academy <br>
+              Specialization in User Interface & User Experience Designing
+            </div>
+                        
+            <div class="edu">
+              Pursuing B.Com (Hons),<br>
+              School of Open Learning, University of Delhi<br>
+              3rd Year
+            </div>
+
+            <div class="edu">
+              Class 12 (Passed), 2024<br>
+              Senior Secondary Education (CBSE)
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+
+</html>
